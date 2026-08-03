@@ -48,12 +48,6 @@ Embedded systems, robotics, FPGA & IoT — turning ideas into hardware, one trac
 
 ---
 
-## 📊 Stats
-
-![Abdullah's GitHub stats](https://github-readme-stats.vercel.app/api?username=GlitchedAbdul&show_icons=true&theme=dark&hide_border=true&bg_color=0A0B14&title_color=3EE6D6&icon_color=7C5CFF&text_color=E8E9F5)
-
----
-
 ## 🔌 Open a connection
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-glitchedabdul.github.io-0E7A55?style=for-the-badge)](https://glitchedabdul.github.io)
