@@ -46,7 +46,7 @@ Embedded systems, robotics, FPGA & IoT. Turning ideas into hardware, one trace a
 
 - 🕹️ Gaming since age 4, and built my own PC from scratch, part by part
 - ⚔️ FromSoftware loyalist: Dark Souls · Elden Ring · Sekiro · Bloodborne
-- 📺 Currently: **Elden Ring Nightreign** · **Shangri-La Frontier** · **One Piece**
+- 📺 Currently: **Enshrouded** · **Bleach** · **One Piece**
 - 🏆 Finished God of War (2018) in 2 days. *BOY, that was fast.*
 
 ---
